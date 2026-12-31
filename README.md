@@ -6,7 +6,7 @@
 
 ## 年度佳贴
 
-- [ ] **2026年** <https://tieba.baidu.com/p/11311285888>
+- [x] **2026年** <https://tieba.baidu.com/p/11311285888>
 - [x] **2025年** <https://tieba.baidu.com/p/10354221105>
 - [x] **2024年** <https://tieba.baidu.com/p/9354404050>
 - [x] **2023年** <https://tieba.baidu.com/p/8807455743>
@@ -26,9 +26,9 @@
   - 一般帖子 (截止到 2023.04.30) `ruozhiba-title-norm.json`
 - [x] <https://docs.qq.com/sheet/DUlZ6aURhamdwb1RO>
   - 腾讯文档 - 弱智吧集锦 （年度盘点、疑问句）
-- ~~https://huggingface.co/datasets/XiaoShuiAt/ruozhiba/~~
-
-- [ ] https://github.com/FunnySaltyFish/Better-Ruozhiba
-- [ ] https://huggingface.co/datasets/kirp/ruozhiba-raw
-- [ ] https://huggingface.co/datasets/LooksJuicy/ruozhiba
-- [ ] https://www.kaggle.com/datasets/zhangcenwei/ruozhiba
+- 更多：
+  - ~~https://huggingface.co/datasets/XiaoShuiAt/ruozhiba/~~
+  - [ ] https://huggingface.co/datasets/kirp/ruozhiba-raw
+  - [ ] https://huggingface.co/datasets/LooksJuicy/ruozhiba
+  - [ ] https://github.com/FunnySaltyFish/Better-Ruozhiba
+  - [ ] https://www.kaggle.com/datasets/zhangcenwei/ruozhiba
