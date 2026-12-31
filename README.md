@@ -6,6 +6,7 @@
 
 ## 年度佳贴
 
+- [ ] **2026年** <https://tieba.baidu.com/p/11311285888>
 - [x] **2025年** <https://tieba.baidu.com/p/10354221105>
 - [x] **2024年** <https://tieba.baidu.com/p/9354404050>
 - [x] **2023年** <https://tieba.baidu.com/p/8807455743>
